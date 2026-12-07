@@ -17,8 +17,12 @@ parameters:
         #
         # Betroffen wären nur Sammlungs-Methoden direkt am Suchergebnis (`first()`, `filter()`, …).
         # Die gibt es hier nicht — geprüft beim Umstieg auf die Schreibweise von Shopware 6.8.
+        #
+        # Seit 6.7.17.0 trägt die Klasse die Ankündigung nicht mehr, die Meldungen entfallen dort. Live läuft noch
+        # auf 6.7.16; bis dahin gilt die Ausnahme weiter und darf auf der neuen Fassung ohne Treffer bleiben.
         -
             message: '#(Call to method \w+\(\) of deprecated class|Instantiation of deprecated class|Access to constant on deprecated class|Return type of (anonymous function|method) [^ ]* ?has typehint with deprecated class) Shopware\\Core\\Framework\\DataAbstractionLayer\\Search\\EntitySearchResult#'
+            reportUnmatched: false
 
         # In Tests gibt es keinen Aufrufer, aus dem sich ein Kontext ableiten ließe. Ein aufgebauter
         # Nutzerkontext täuschte eine Abhängigkeit vor, die der Test gar nicht hat.

@@ -1,3 +1,8 @@
+# Unveröffentlicht
+
+- Intern: Die PHPStan-Ausnahme für die angekündigte Änderung an `EntitySearchResult` darf ohne Treffer bleiben. Seit
+  Shopware 6.7.17.0 fehlt die Ankündigung, die Prüfung schlug dort sonst fehl. Im Shop ändert sich nichts.
+
 # 2.1.7
 
 - **Über die Store-API kommt die Kundeneingabe jetzt tatsächlich an.** 2.1.5 las den Namen `items`, suchte die
